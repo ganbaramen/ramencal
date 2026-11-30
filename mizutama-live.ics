@@ -53,11 +53,44 @@ DESCRIPTION:銀座BASE GRANBELL\nIDOLGROW vol.31\nhttps://oishii.love/mizu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:「SELENE PRINCESS」#85
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261206
+UID:2026-12-06-2@mizutama-cal
+DESCRIPTION:白金高輪SELENEb2\n「SELENE PRINCESS」#85\nhttps://oishii
+ .love/mizutama/live/2026/11/6846/\n\nOP/ST 10:00/10:15\n前方 ¥6\,000\nA
+ DV ¥3\,000 DOOR 各+¥500 +1D\n\n🎤出演 13:40〜\n📸特典会 A 14:
+ 25〜\n\n▼出演\n美味しい水玉 / アイドル革命 / iRiNE / 有
+ いただ天メリー！ / 可愛いって言わないと呪う！ / Kitty
+ _z / 君とのシナリオ / しろもん / 透色ドロップ / Drawry. /
+  なないろパンダちゃん。 / Noreco / ParaLulu / PHiZZ / フィル
+ フェリーチェ / べるべっとセンテンス / Poppin’Parade / My
+ _Stage / 未完成パズル / ミルフィオーレ / MATE×MATE! / LOVEME
+  / LUVRiX / Rea Lis / Loulouchouchou\n\n▼チケット\nhttps://livepocke
+ t.jp/e/selepri_1206\n11/4(水)20:00〜\n\n※アルコール提供無し\n
+ ※再入場可（追加ドリンク代あり）\n\n※モッシュ、ダ
+ イブ、リフト他危険行為は一切禁止とさせていただき
+ ます。\n※会場内に飲食物の持ち込みは、お断りさせて
+ いただきます。\n※泥酔者の入場は、お断りいたします
+ 。\n※会場周辺でのたむろ、大声での会話は近隣の迷惑
+ になる為、ご遠慮ください。\n※会場周辺での喫煙は近
+ 隣の迷惑になる為、禁止とさせていただきます。\n※出
+ 演者都合によるキャンセルの場合、チケット代の払い
+ 戻しはお受けできません。\n※本公演ではチケット購入
+ 確定後、お客様のご都合によるチケットのキャンセル
+ ・払い戻しは受け付けておりません。\n※入場時チケッ
+ ト読み込みの際スクリーンショットでの提示は禁止と
+ なります。\n上記のルールをお守りになれない場合、ご
+ 退場していただく場合がございます。予めご了承くだ
+ さい。
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:OISHII.inc Presents「美味しいイベント」-Family restauran
  t-
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261210
-UID:2026-12-10-2@mizutama-cal
+UID:2026-12-10-3@mizutama-cal
 DESCRIPTION:Spotify O-Crest\nOISHII.inc Presents「美味しいイベン
  ト」-Family restaurant-\nhttps://oishii.love/mizutama/live/2026/11/6836/
  \n\nOP/ST 18:15/18:45\n優先(A) ¥4\,000 ※枚数限定\n一般(B) ¥1\,
@@ -80,7 +113,7 @@ BEGIN:VEVENT
 SUMMARY:INFINITY LIVE presents『WHITEDAYS』
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261213
-UID:2026-12-13-3@mizutama-cal
+UID:2026-12-13-4@mizutama-cal
 DESCRIPTION:下北沢MOSAiC\nINFINITY LIVE presents『WHITEDAYS』\nhttps:
  //oishii.love/mizutama/live/2026/11/6839/\n\nOP/ST 10:30/10:45\n優先入
  場 ¥3\,100\nADV ¥2\,600 DOOR ¥3\,200 +1D\n\n🎤出演 14:20〜\n📸
@@ -95,7 +128,7 @@ SUMMARY:kijō no kūron 六歌 恋町 -ﾘｯｶ ｺﾏﾁ- 生誕主催
  公演「なかよしくらぶ 決起集会2026 ふゆ」
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261215
-UID:2026-12-15-4@mizutama-cal
+UID:2026-12-15-5@mizutama-cal
 DESCRIPTION:SHIBUYA DESEO mini VV\nkijō no kūron 六歌 恋町 -ﾘｯ
  ｶ ｺﾏﾁ- 生誕主催公演「なかよしくらぶ 決起集会2026
   ふゆ」\nhttps://oishii.love/mizutama/live/2026/11/6843/\n\n2026/12/15(
@@ -111,31 +144,68 @@ BEGIN:VEVENT
 SUMMARY:#ﾆｷﾌﾟﾚ『カンシャサイ。-冬-』
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261216
-UID:2026-12-16-5@mizutama-cal
+UID:2026-12-16-6@mizutama-cal
 DESCRIPTION:渋谷各会場\n#ﾆｷﾌﾟﾚ『カンシャサイ。-冬-
  』\nhttps://oishii.love/mizutama/live/2026/11/6801/\n\n渋谷音楽堂 / 
  Shibuya Milkyway / SHIBUYA THE GAME / Star Lounge / CHELSEA HOTEL / TAKE O
- FF7 / GARRET UDAGAWA / SHIBUYA CYCLONE / GARRET UDAGAWA\n\nOP/ST TBA\n先
- 行 ¥4\,500 ADV ¥5\,500 +1D\n\n▼出演\n美味しい水玉 / 美味し
- い曖昧 / 美味しい贖罪 / AFTERS / alma / AZ-ON / BabyQuartzs / BEL
- LRING少女ハート / buGG / Chalca / CUBΣLIC / Drawry. / ENDER YEAHHHz 
- / Finally / FOKALITE / HATENO / Hellzapoppin’ / I to U $CREAMing / iRiNE
-  / .LiNIXLiNE. / LOOPARADE / LΩPARA / LUVRiX / Magi / Maison de Queen / M
- APA / Ma’Scar’Piece / P1QUE / Payrin’s / PinkySpice / PURE ME / Rea 
- Lis / RePLAY / sequel / SHAKEBE / SWANTICK / THE PINK MINDS / TOKYOてふ
- てふ / wolfwaltz / YA’ABURNEE / zanka / 9DayzGlitchClubTokyo / アイ
- マイ！ / アキストゼネコ / アストレイル / クモリノチ
- 。 / シャルロット / ツキナミ / トナリア / 碧の途中式 /
-  神薙-時うさぎ- / 寄絋-Yo2La-\n…more!!\n\n▼チケット\nhttps
- ://t-dv.com/20261216_nikipre\n先行：11/3(火)12:00〜11/16(月)23:59\n
- 一般：11/17(火)12:00〜
+ FF7 / GARRET UDAGAWA / SHIBUYA CYCLONE / GARRET UDAGAWA\n\nOP/ST 15:40/16:
+ 10\n先行 ¥4\,500 ADV ¥5\,500 +1D\n\n▼出演\n美味しい水玉 / 
+ 美味しい曖昧 / 美味しい贖罪 / AFTERS / alma / AZ-ON / BabyQuar
+ tzs / BELLRING少女ハート / buGG / Chalca / CUBΣLIC / Drawry. / ELEVY
+ Z / ENDER YEAHHHz / ENVY PARANOID / Finally / FOKALITE / HATENO / Hellzapo
+ ppin’ / I to U $CREAMing / iRiNE / .LiNIXLiNE. / LOOPARADE / LΩPARA / L
+ UVRiX / Magi / MAGMAZ / Maison de Queen / MAPA / Ma’Scar’Piece / matat
+ abi / Noreco / P1QUE / Payrin’s / PinkySpice / PURE ME / Rea Lis / RePLA
+ Y / sequel / SHAKEBE / SWANTICK / THE PINK MINDS / TOKYOてふてふ / wol
+ fwaltz / YA’ABURNEE / zanka / 9DayzGlitchClubTokyo / アイマイ！ / 
+ アキストゼネコ / アストレイル / クモリノチ。 / シャ
+ ルロット / ツキナミ / トナリア / 碧の途中式 / 幽世脅
+ 嚇 / 神薙-時うさぎ- / 寄絋-Yo2La-\n\n▼チケット\nhttps://t-d
+ v.com/20261216_nikipre\n先行追加：11/28(土)22:00〜12/2(水)23:59\n
+ 一般：12/3(木)12:00〜
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:INFINITY LIVE presents『REPRODUCTION』
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261220
+UID:2026-12-20-7@mizutama-cal
+DESCRIPTION:下北沢CLUB251\nINFINITY LIVE presents『REPRODUCTION』\nht
+ tps://oishii.love/mizutama/live/2026/11/6853/\n\nOP/ST 15:30/15:45\n優先
+ 入場 ¥3\,100\nADV ¥2\,500 DOOR ¥3\,200 +1D\n\n🎤出演 16:10〜\n
+ 📸特典会 17:55〜\n\n▼出演\n美味しい水玉 / LiVS / 8°世界
+ が変われば、 / ponderosa may bloom / 棘-おどろ- / シンダー
+ エラ / NINGENKYOU / 兎アイズ / ENDER YEAHHHz / syqsyq\n\n▼チケ
+ ット\nhttps://t-dv.com/20261220_night\n11/28(土)22:00〜
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:INFINITY LIVE presents『ASTROXMAS 2026 -SNOW GREEN-』
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261225
+UID:2026-12-25-8@mizutama-cal
+DESCRIPTION:下北沢Flowers Loft\nINFINITY LIVE presents『ASTROXMAS 2026
+  -SNOW GREEN-』\nhttps://oishii.love/mizutama/live/2026/11/6857/\n\nMOSAi
+ C / CLUB251 / WAVER / Flowers Loft\n\nリストバンド交換下北沢MOS
+ AiCにて16:45〜\nOPEN 16:45\n2DAY PASS ¥6\,600 ※特典付き\nADV ¥3
+ \,600 DOOR ¥4\,500 +1D\n\n🎤出演 20:15〜\n📸特典会 終演後\n
+ 🎄特典会のみクリスマス衣装着用\n\n▼出演\n美味しい
+ 水玉 / SOMOSOMO / alma / 雨模様のソラリス / Chalca / LUCY / YUGU
+ REMI / 8°世界が変われば、 / 可愛いって言わないと呪う
+ ！ / 開歌-かいか- / BABYTANTS / GREAT MONKEYS / キュニコ / seque
+ l / KIKO / KIRA:MINA / UNDO / 幻色シアター / LOOPARADE / グデイ /
+  the Nulls / LUMI×NOIR / ワガママきいて?? / SUPER REPLiCA / YOTAKA
+  / TRiSPHERE / HATENO / 猫の眼に宇宙 / RICEMOSH!? / SAZANAMi Λug.\n
+ \n▼チケット\n2DAY：https://t-dv.com/20261224_astroxmas\n12/1(火)20
+ :00〜\n1DAY：https://t-dv.com/20261225_astroxmas\n12/1(火)20:30〜\n\n
+ 🕊️2DAY PASS特典\n写メ撮影券(トークあり)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:水玉なミニワンマン -4colors- Day1 Magenta
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270303
-UID:2027-03-03-6@mizutama-cal
+UID:2027-03-03-9@mizutama-cal
 DESCRIPTION:Shibuya Milkyway\n水玉なミニワンマン -4colors- Day1 M
  agenta\nhttps://oishii.love/mizutama/live/2026/10/6693/\n\nOP/ST TBA\n\n4
  公演通し券(S) ¥25\,000\n優先(A) ¥5\,000\n限定手売り(B) ¥500
@@ -155,7 +225,7 @@ BEGIN:VEVENT
 SUMMARY:水玉なミニワンマン -4colors- Day2 Amber
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270310
-UID:2027-03-10-7@mizutama-cal
+UID:2027-03-10-10@mizutama-cal
 DESCRIPTION:Shibuya Milkyway\n水玉なミニワンマン -4colors- Day2 A
  mber\nhttps://oishii.love/mizutama/live/2026/10/6695/\n\nOP/ST TBA\n\n4公
  演通し券(S) ¥25\,000\n優先(A) ¥5\,000\n限定手売り(B) ¥500 
@@ -175,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:水玉なミニワンマン -4colors- Day3 Violet
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270317
-UID:2027-03-17-8@mizutama-cal
+UID:2027-03-17-11@mizutama-cal
 DESCRIPTION:Shibuya Milkyway\n水玉なミニワンマン -4colors- Day3 V
  iolet\nhttps://oishii.love/mizutama/live/2026/10/6700/\n\nOP/ST TBA\n\n4
  公演通し券(S) ¥25\,000\n優先(A) ¥5\,000\n限定手売り(B) ¥500
@@ -195,7 +265,7 @@ BEGIN:VEVENT
 SUMMARY:水玉なミニワンマン -4colors- Day4 Prism
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270327
-UID:2027-03-27-9@mizutama-cal
+UID:2027-03-27-12@mizutama-cal
 DESCRIPTION:Shibuya Milkyway\n水玉なミニワンマン -4colors- Day4 P
  rism\nhttps://oishii.love/mizutama/live/2026/10/6702/\n\nOP/ST TBA\n\n4公
  演通し券(S) ¥25\,000\n優先(A) ¥5\,000\n限定手売り(B) ¥500 
