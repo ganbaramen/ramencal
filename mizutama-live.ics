@@ -3,46 +3,10 @@ VERSION:2.0
 PRODID:-//Mizutama Live Calendar//ramencal//
 X-WR-CALNAME:美味しい水玉非公式カレンダー
 BEGIN:VEVENT
-SUMMARY:イオ vol.1
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261202
-UID:2026-12-02-0@mizutama-cal
-DESCRIPTION:GOTANDA G6\nイオ vol.1\nhttps://oishii.love/mizutama/live/20
- 26/11/6809/\n\nOP/ST 17:15/17:45\nFRONT ¥3\,000 GENERAL ¥2\,000 +1D\n\n
- 🎤出演 19:55〜\n📸特典会 C 20:25〜\n\n▼出演\n美味しい
- 水玉 / 桃色革命 / プエラの絶対値 / サイレントフィル
- ム / iCONiQ / Re:IDOL / LiVREAL / spiralia / ARLEY×EARLY\n\n▼チケッ
- ト\nhttps://t-dv.com/FMjBEr8d6rKuAKSrYIOP\n11/19(金)20:00〜\n\n【注
- 意事項とご協力のお願い】\n※スタッフの注意や警告を
- お聞きいただけない場合、ご退場をお願いすることが
- ございます。その際のチケット代の返金等は出来かね
- ますので、ご理解ご了承の程、宜しくお願いいたしま
- す。\n※出演者・出演＆特典会時間はメンバーの体調不
- 良やスケジュールの都合等の理由により、変更になる
- 可能性がありますので予めご了承ください。その際の
- 返金などは一切応じられませんので予めご了承くださ
- い。\n※イベントなど開始時間、終了時間が変更になる
- 可能性もございますので、予めご了承ください。\n※シ
- ートや荷物、私物等での席取り等は全面的に禁止いた
- します。移動時は、お荷物をご持参いただきますよう
- 、宜しくお願いいたします。また、撤去した物、及び
- 放置されている物に関して盗難・破損など主催者・会
- 場・出演者は一切の責任を負いません。\n※当日はご購
- 入いただきましたチケットの番号順にお呼びいたしま
- す。\n※お荷物、貴重品の管理はお客様ご自身で管理お
- 願いいたします。盗難の際は弊社は一切の責任を負い
- ませんのでご了承ください。\n※会場内でのトラブルや
- 、お客様同士での怪我、破損時は弊社は一切の責任を
- 負いませんのでご了承ください。\n※会場内は、入場規
- 制をかける場合がございます。予めご了承の程、宜し
- くお願い申し上げます。
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:IDOLGROW vol.31
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261205
-UID:2026-12-05-1@mizutama-cal
+UID:2026-12-05-0@mizutama-cal
 DESCRIPTION:銀座BASE GRANBELL\nIDOLGROW vol.31\nhttps://oishii.love/mizu
  tama/live/2026/11/6805/\n\nOP/ST 10:30/11:00\nVIP ¥5\,000\nADV ¥3\,000 D
  OOR 各+¥500 +1D\n\n🎤出演 13:30〜\n📸特典会 C 14:15〜\n\n▼
@@ -56,7 +20,7 @@ BEGIN:VEVENT
 SUMMARY:「SELENE PRINCESS」#85
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261206
-UID:2026-12-06-2@mizutama-cal
+UID:2026-12-06-1@mizutama-cal
 DESCRIPTION:白金高輪SELENEb2\n「SELENE PRINCESS」#85\nhttps://oishii
  .love/mizutama/live/2026/11/6846/\n\nOP/ST 10:00/10:15\n前方 ¥6\,000\nA
  DV ¥3\,000 DOOR 各+¥500 +1D\n\n🎤出演 13:40〜\n📸特典会 A 14:
@@ -90,7 +54,7 @@ SUMMARY:OISHII.inc Presents「美味しいイベント」-Family restauran
  t-
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261210
-UID:2026-12-10-3@mizutama-cal
+UID:2026-12-10-2@mizutama-cal
 DESCRIPTION:Spotify O-Crest\nOISHII.inc Presents「美味しいイベン
  ト」-Family restaurant-\nhttps://oishii.love/mizutama/live/2026/11/6836/
  \n\nOP/ST 18:15/18:45\n優先(A) ¥4\,000 ※枚数限定\n一般(B) ¥1\,
@@ -107,6 +71,20 @@ DESCRIPTION:Spotify O-Crest\nOISHII.inc Presents「美味しいイベン
  で抽選受付いたします\nhttps://oishii-fc.bitfan.id/events/25150\n
  抽選先行：〜11/27(金)23:59\n\nhttps://livepocket.jp/e/8ukb1\n一般
  販売：12/4(金)12:00〜
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:IDOLGROW vol.32
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261212
+UID:2026-12-12-3@mizutama-cal
+DESCRIPTION:銀座BASE GRANBELL\nIDOLGROW vol.32\nhttps://oishii.love/mizu
+ tama/live/2026/12/6866/\n\nOP/ST 12:00/12:30\nVIP ¥5\,000\nADV ¥3\,000 D
+ OOR 各+¥500 +1D\n\n🎤出演 15:30〜\n📸特典会 B 16:10〜\n\n▼
+ 出演\n美味しい水玉 / 美味しい曖昧 / じゅじゅ / ギガLOV
+ Eアップビート / 会心ノ一撃 / シンダーエラ / dear kiss / N
+ INGENKYOU / Buddha TOKYO / SugarNote / Noreco / YOTAKA / KIKO\n\n▼チケ
+ ット\nhttps://livepocket.jp/e/2ozmr\n12/2(水)22:00〜
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -145,24 +123,25 @@ SUMMARY:#ﾆｷﾌﾟﾚ『カンシャサイ。-冬-』
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261216
 UID:2026-12-16-6@mizutama-cal
-DESCRIPTION:渋谷各会場\n#ﾆｷﾌﾟﾚ『カンシャサイ。-冬-
- 』\nhttps://oishii.love/mizutama/live/2026/11/6801/\n\n渋谷音楽堂 / 
- Shibuya Milkyway / SHIBUYA THE GAME / Star Lounge / CHELSEA HOTEL / TAKE O
- FF7 / GARRET UDAGAWA / SHIBUYA CYCLONE / GARRET UDAGAWA\n\nOP/ST 15:40/16:
- 10\n先行 ¥4\,500 ADV ¥5\,500 +1D\n\n▼出演\n美味しい水玉 / 
- 美味しい曖昧 / 美味しい贖罪 / AFTERS / alma / AZ-ON / BabyQuar
- tzs / BELLRING少女ハート / buGG / Chalca / CUBΣLIC / Drawry. / ELEVY
- Z / ENDER YEAHHHz / ENVY PARANOID / Finally / FOKALITE / HATENO / Hellzapo
- ppin’ / I to U $CREAMing / iRiNE / .LiNIXLiNE. / LOOPARADE / LΩPARA / L
- UVRiX / Magi / MAGMAZ / Maison de Queen / MAPA / Ma’Scar’Piece / matat
- abi / Noreco / P1QUE / Payrin’s / PinkySpice / PURE ME / Rea Lis / RePLA
- Y / sequel / SHAKEBE / SWANTICK / THE PINK MINDS / TOKYOてふてふ / wol
- fwaltz / YA’ABURNEE / zanka / 9DayzGlitchClubTokyo / アイマイ！ / 
- アキストゼネコ / アストレイル / クモリノチ。 / シャ
- ルロット / ツキナミ / トナリア / 碧の途中式 / 幽世脅
- 嚇 / 神薙-時うさぎ- / 寄絋-Yo2La-\n\n▼チケット\nhttps://t-d
- v.com/20261216_nikipre\n先行追加：11/28(土)22:00〜12/2(水)23:59\n
- 一般：12/3(木)12:00〜
+DESCRIPTION:渋谷Star Lounge\n#ﾆｷﾌﾟﾚ『カンシャサイ。-
+ 冬-』\nhttps://oishii.love/mizutama/live/2026/12/6801/\n\n渋谷音楽
+ 堂 / Shibuya Milkyway / SHIBUYA THE GAME / Star Lounge / CHELSEA HOTEL / 
+ TAKE OFF7 / GARRET UDAGAWA / SHIBUYA CYCLONE / GARRET UDAGAWA\n\nOP/ST 15:
+ 40/16:10\n先行 ¥4\,500 ADV ¥5\,500 +1D\n\n🎤出演 17:20～\n📸特
+ 典会 ワールド宇田川ビル405 18:30～\n\n▼出演\n美味しい
+ 水玉 / 美味しい曖昧 / 美味しい贖罪 / AFTERS / alma / AZ-ON /
+  BabyQuartzs / BELLRING少女ハート / buGG / Chalca / CUBΣLIC / Drawry
+ . / ELEVYZ / ENDER YEAHHHz / ENVY PARANOID / Finally / FOKALITE / HATENO /
+  Hellzapoppin’ / I to U $CREAMing / iRiNE / .LiNIXLiNE. / LOOPARADE / L
+ ΩPARA / LUVRiX / Magi / MAGMAZ / Maison de Queen / MAPA / Ma’Scar’Pie
+ ce / matatabi / Noreco / P1QUE / Payrin’s / PinkySpice / PURE ME / Rea L
+ is / RePLAY / sequel / SHAKEBE / SWANTICK / THE PINK MINDS / TOKYOてふ
+ てふ / wolfwaltz / YA’ABURNEE / zanka / 9DayzGlitchClubTokyo / アイ
+ マイ！ / アキストゼネコ / アストレイル / クモリノチ
+ 。 / シャルロット / ツキナミ / トナリア / 碧の途中式 /
+  幽世脅嚇 / 神薙-時うさぎ- / 寄絋-Yo2La-\n\n▼チケット\nh
+ ttps://t-dv.com/20261216_nikipre\n先行追加：11/28(土)22:00〜12/2(
+ 水)23:59\n一般：12/3(木)12:00〜
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
