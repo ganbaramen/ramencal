@@ -3,24 +3,10 @@ VERSION:2.0
 PRODID:-//Mizutama Live Calendar//ramencal//
 X-WR-CALNAME:美味しい水玉非公式カレンダー
 BEGIN:VEVENT
-SUMMARY:IDOLGROW vol.31
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261205
-UID:2026-12-05-0@mizutama-cal
-DESCRIPTION:銀座BASE GRANBELL\nIDOLGROW vol.31\nhttps://oishii.love/mizu
- tama/live/2026/11/6805/\n\nOP/ST 10:30/11:00\nVIP ¥5\,000\nADV ¥3\,000 D
- OOR 各+¥500 +1D\n\n🎤出演 13:30〜\n📸特典会 C 14:15〜\n\n▼
- 出演\n美味しい水玉 / 美味しい曖昧 / I to U $CREAMing!! / SOM
- OSOMO / AQ / 月刊PAM / BabyQuartz / ピューパ!! / 会心ノ一撃 / N
- INGENKYOU / Lion net girl / キキレイレイ / YOTAKA / ug/y\n\n▼チ
- ケット\nhttps://livepocket.jp/e/e1zj8\n11/22(日)22:00〜
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:「SELENE PRINCESS」#85
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261206
-UID:2026-12-06-1@mizutama-cal
+UID:2026-12-06-0@mizutama-cal
 DESCRIPTION:白金高輪SELENEb2\n「SELENE PRINCESS」#85\nhttps://oishii
  .love/mizutama/live/2026/11/6846/\n\nOP/ST 10:00/10:15\n前方 ¥6\,000\nA
  DV ¥3\,000 DOOR 各+¥500 +1D\n\n🎤出演 13:40〜\n📸特典会 A 14:
@@ -54,7 +40,7 @@ SUMMARY:OISHII.inc Presents「美味しいイベント」-Family restauran
  t-
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261210
-UID:2026-12-10-2@mizutama-cal
+UID:2026-12-10-1@mizutama-cal
 DESCRIPTION:Spotify O-Crest\nOISHII.inc Presents「美味しいイベン
  ト」-Family restaurant-\nhttps://oishii.love/mizutama/live/2026/11/6836/
  \n\nOP/ST 18:15/18:45\n優先(A) ¥4\,000 ※枚数限定\n一般(B) ¥1\,
@@ -77,7 +63,7 @@ BEGIN:VEVENT
 SUMMARY:IDOLGROW vol.32
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261212
-UID:2026-12-12-3@mizutama-cal
+UID:2026-12-12-2@mizutama-cal
 DESCRIPTION:銀座BASE GRANBELL\nIDOLGROW vol.32\nhttps://oishii.love/mizu
  tama/live/2026/12/6866/\n\nOP/ST 12:00/12:30\nVIP ¥5\,000\nADV ¥3\,000 D
  OOR 各+¥500 +1D\n\n🎤出演 15:30〜\n📸特典会 B 16:10〜\n\n▼
@@ -91,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:INFINITY LIVE presents『WHITEDAYS』
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261213
-UID:2026-12-13-4@mizutama-cal
+UID:2026-12-13-3@mizutama-cal
 DESCRIPTION:下北沢MOSAiC\nINFINITY LIVE presents『WHITEDAYS』\nhttps:
  //oishii.love/mizutama/live/2026/11/6839/\n\nOP/ST 10:30/10:45\n優先入
  場 ¥3\,100\nADV ¥2\,600 DOOR ¥3\,200 +1D\n\n🎤出演 14:20〜\n📸
@@ -106,7 +92,7 @@ SUMMARY:kijō no kūron 六歌 恋町 -ﾘｯｶ ｺﾏﾁ- 生誕主催
  公演「なかよしくらぶ 決起集会2026 ふゆ」
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261215
-UID:2026-12-15-5@mizutama-cal
+UID:2026-12-15-4@mizutama-cal
 DESCRIPTION:SHIBUYA DESEO mini VV\nkijō no kūron 六歌 恋町 -ﾘｯ
  ｶ ｺﾏﾁ- 生誕主催公演「なかよしくらぶ 決起集会2026
   ふゆ」\nhttps://oishii.love/mizutama/live/2026/11/6843/\n\n2026/12/15(
@@ -122,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:#ﾆｷﾌﾟﾚ『カンシャサイ。-冬-』
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261216
-UID:2026-12-16-6@mizutama-cal
+UID:2026-12-16-5@mizutama-cal
 DESCRIPTION:渋谷Star Lounge\n#ﾆｷﾌﾟﾚ『カンシャサイ。-
  冬-』\nhttps://oishii.love/mizutama/live/2026/12/6801/\n\n渋谷音楽
  堂 / Shibuya Milkyway / SHIBUYA THE GAME / Star Lounge / CHELSEA HOTEL / 
@@ -148,7 +134,7 @@ BEGIN:VEVENT
 SUMMARY:INFINITY LIVE presents『REPRODUCTION』
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261220
-UID:2026-12-20-7@mizutama-cal
+UID:2026-12-20-6@mizutama-cal
 DESCRIPTION:下北沢CLUB251\nINFINITY LIVE presents『REPRODUCTION』\nht
  tps://oishii.love/mizutama/live/2026/11/6853/\n\nOP/ST 15:30/15:45\n優先
  入場 ¥3\,100\nADV ¥2\,500 DOOR ¥3\,200 +1D\n\n🎤出演 16:10〜\n
@@ -162,7 +148,7 @@ BEGIN:VEVENT
 SUMMARY:INFINITY LIVE presents『ASTROXMAS 2026 -SNOW GREEN-』
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261225
-UID:2026-12-25-8@mizutama-cal
+UID:2026-12-25-7@mizutama-cal
 DESCRIPTION:下北沢Flowers Loft\nINFINITY LIVE presents『ASTROXMAS 2026
   -SNOW GREEN-』\nhttps://oishii.love/mizutama/live/2026/11/6857/\n\nMOSAi
  C / CLUB251 / WAVER / Flowers Loft\n\nリストバンド交換下北沢MOS
@@ -184,7 +170,7 @@ BEGIN:VEVENT
 SUMMARY:水玉なミニワンマン -4colors- Day1 Magenta
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270303
-UID:2027-03-03-9@mizutama-cal
+UID:2027-03-03-8@mizutama-cal
 DESCRIPTION:Shibuya Milkyway\n水玉なミニワンマン -4colors- Day1 M
  agenta\nhttps://oishii.love/mizutama/live/2026/10/6693/\n\nOP/ST TBA\n\n4
  公演通し券(S) ¥25\,000\n優先(A) ¥5\,000\n限定手売り(B) ¥500
@@ -204,7 +190,7 @@ BEGIN:VEVENT
 SUMMARY:水玉なミニワンマン -4colors- Day2 Amber
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270310
-UID:2027-03-10-10@mizutama-cal
+UID:2027-03-10-9@mizutama-cal
 DESCRIPTION:Shibuya Milkyway\n水玉なミニワンマン -4colors- Day2 A
  mber\nhttps://oishii.love/mizutama/live/2026/10/6695/\n\nOP/ST TBA\n\n4公
  演通し券(S) ¥25\,000\n優先(A) ¥5\,000\n限定手売り(B) ¥500 
@@ -224,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:水玉なミニワンマン -4colors- Day3 Violet
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270317
-UID:2027-03-17-11@mizutama-cal
+UID:2027-03-17-10@mizutama-cal
 DESCRIPTION:Shibuya Milkyway\n水玉なミニワンマン -4colors- Day3 V
  iolet\nhttps://oishii.love/mizutama/live/2026/10/6700/\n\nOP/ST TBA\n\n4
  公演通し券(S) ¥25\,000\n優先(A) ¥5\,000\n限定手売り(B) ¥500
@@ -244,7 +230,7 @@ BEGIN:VEVENT
 SUMMARY:水玉なミニワンマン -4colors- Day4 Prism
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270327
-UID:2027-03-27-12@mizutama-cal
+UID:2027-03-27-11@mizutama-cal
 DESCRIPTION:Shibuya Milkyway\n水玉なミニワンマン -4colors- Day4 P
  rism\nhttps://oishii.love/mizutama/live/2026/10/6702/\n\nOP/ST TBA\n\n4公
  演通し券(S) ¥25\,000\n優先(A) ¥5\,000\n限定手売り(B) ¥500 
