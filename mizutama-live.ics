@@ -3,27 +3,10 @@ VERSION:2.0
 PRODID:-//Mizutama Live Calendar//ramencal//
 X-WR-CALNAME:美味しい水玉非公式カレンダー
 BEGIN:VEVENT
-SUMMARY:kijō no kūron 六歌 恋町 -ﾘｯｶ ｺﾏﾁ- 生誕主催
- 公演「なかよしくらぶ 決起集会2026 ふゆ」
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261215
-UID:2026-12-15-0@mizutama-cal
-DESCRIPTION:SHIBUYA DESEO mini VV\nkijō no kūron 六歌 恋町 -ﾘｯ
- ｶ ｺﾏﾁ- 生誕主催公演「なかよしくらぶ 決起集会2026
-  ふゆ」\nhttps://oishii.love/mizutama/live/2026/11/6843/\n\n2026/12/15(
- 火)\nSHIBUYA DESEO mini VV\n\nOP/ST 18:00/18:30\nSP ¥5\,000 ※特典付
- き\nADV ¥2\,500 DOOR ¥3\,000 +1D\n\n🎤出演 19:55〜\n📸特典会 
- 終演後\n\n▼出演\n美味しい水玉\nkijō no kūron\nVillage in Ma
- ier\nクリームソーダズ\nil pleut\n\n▼チケット\nhttps://livepo
- cket.jp/e/x0y9e\n先行：11/24(火)19:00〜12/4(金)23:59\n一般：11/24
- (火)19:00〜
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:#ﾆｷﾌﾟﾚ『カンシャサイ。-冬-』
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261216
-UID:2026-12-16-1@mizutama-cal
+UID:2026-12-16-0@mizutama-cal
 DESCRIPTION:渋谷Star Lounge\n#ﾆｷﾌﾟﾚ『カンシャサイ。-
  冬-』\nhttps://oishii.love/mizutama/live/2026/12/6801/\n\n渋谷音楽
  堂 / Shibuya Milkyway / SHIBUYA THE GAME / Star Lounge / CHELSEA HOTEL / 
@@ -49,7 +32,7 @@ BEGIN:VEVENT
 SUMMARY:INFINITY LIVE presents『REPRODUCTION』
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261220
-UID:2026-12-20-2@mizutama-cal
+UID:2026-12-20-1@mizutama-cal
 DESCRIPTION:下北沢CLUB251\nINFINITY LIVE presents『REPRODUCTION』\nht
  tps://oishii.love/mizutama/live/2026/11/6853/\n\nOP/ST 15:30/15:45\n優先
  入場 ¥3\,100\nADV ¥2\,500 DOOR ¥3\,200 +1D\n\n🎤出演 16:10〜\n
@@ -63,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:INFINITY LIVE presents『ASTROXMAS 2026 -SNOW GREEN-』
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261225
-UID:2026-12-25-3@mizutama-cal
+UID:2026-12-25-2@mizutama-cal
 DESCRIPTION:下北沢Flowers Loft\nINFINITY LIVE presents『ASTROXMAS 2026
   -SNOW GREEN-』\nhttps://oishii.love/mizutama/live/2026/11/6857/\n\nMOSAi
  C / CLUB251 / WAVER / Flowers Loft\n\nリストバンド交換下北沢MOS
@@ -85,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:水玉なミニワンマン -4colors- Day1 Magenta
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270303
-UID:2027-03-03-4@mizutama-cal
+UID:2027-03-03-3@mizutama-cal
 DESCRIPTION:Shibuya Milkyway\n水玉なミニワンマン -4colors- Day1 M
  agenta\nhttps://oishii.love/mizutama/live/2026/10/6693/\n\nOP/ST TBA\n\n4
  公演通し券(S) ¥25\,000\n優先(A) ¥5\,000\n限定手売り(B) ¥500
@@ -105,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:水玉なミニワンマン -4colors- Day2 Amber
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270310
-UID:2027-03-10-5@mizutama-cal
+UID:2027-03-10-4@mizutama-cal
 DESCRIPTION:Shibuya Milkyway\n水玉なミニワンマン -4colors- Day2 A
  mber\nhttps://oishii.love/mizutama/live/2026/10/6695/\n\nOP/ST TBA\n\n4公
  演通し券(S) ¥25\,000\n優先(A) ¥5\,000\n限定手売り(B) ¥500 
@@ -125,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:水玉なミニワンマン -4colors- Day3 Violet
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270317
-UID:2027-03-17-6@mizutama-cal
+UID:2027-03-17-5@mizutama-cal
 DESCRIPTION:Shibuya Milkyway\n水玉なミニワンマン -4colors- Day3 V
  iolet\nhttps://oishii.love/mizutama/live/2026/10/6700/\n\nOP/ST TBA\n\n4
  公演通し券(S) ¥25\,000\n優先(A) ¥5\,000\n限定手売り(B) ¥500
@@ -145,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:水玉なミニワンマン -4colors- Day4 Prism
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270327
-UID:2027-03-27-7@mizutama-cal
+UID:2027-03-27-6@mizutama-cal
 DESCRIPTION:Shibuya Milkyway\n水玉なミニワンマン -4colors- Day4 P
  rism\nhttps://oishii.love/mizutama/live/2026/10/6702/\n\nOP/ST TBA\n\n4公
  演通し券(S) ¥25\,000\n優先(A) ¥5\,000\n限定手売り(B) ¥500 
